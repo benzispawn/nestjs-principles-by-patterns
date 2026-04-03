@@ -1,0 +1,4 @@
+export const LIFECYCLE = {
+    SINGLETON: 'SINGLETON',
+    TRANSIENT: 'TRANSIENT',
+};

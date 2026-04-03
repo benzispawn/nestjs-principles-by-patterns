@@ -3,7 +3,7 @@ export class UserController {
     this.userService = userService;
   }
 
-  handleGetUser(id) {
+  getUser(id) {
     return this.userService.getUserProfile(id);
   }
 }
