@@ -39,6 +39,7 @@ export class Container {
 
         if (provider.lifecycle === LIFECYCLE.SINGLETON) {
             if (!this.singletons.has(token)) {
+                console.log(`[Container] Creating singleton ${String(token.description || token)}`);
                 const instance = provider.useFactory(this);
                 this.singletons.set(token, instance);
             }
@@ -47,6 +48,7 @@ export class Container {
         }
 
         if (provider.lifecycle === LIFECYCLE.TRANSIENT) {
+            console.log(`[Container] Creating transient ${String(token.description || token)}`);
             return provider.useFactory(this);
         }
 
