@@ -1,10 +1,7 @@
-import { UserRepository } from './user-repository.js';
-import { Logger } from '../shared/logger.js';
-
 export class UserService {
-    constructor() {
-        this.userRepository = new UserRepository();
-        this.logger = new Logger();
+    constructor(userRepository, logger) {
+        this.userRepository = userRepository;
+        this.logger = logger;
     }
 
     getUserProfile(userId) {

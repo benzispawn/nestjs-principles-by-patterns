@@ -1,8 +1,6 @@
-import { DataBaseClient } from '../database/database-client.js';
-
 export class UserRepository {
-    constructor() {
-        this.databaseClient = new DataBaseClient();
+    constructor(databaseClient) {
+        this.databaseClient = databaseClient;
     }
 
     findById(id) {

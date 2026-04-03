@@ -1,8 +1,6 @@
-import { UserService } from './user-service.js';
-
 export class UserController {
-  constructor() {
-    this.userService = new UserService();
+  constructor(userService) {
+    this.userService = userService;
   }
 
   handleGetUser(id) {
