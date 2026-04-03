@@ -43,7 +43,7 @@ container.register({
 
 container.register({
     token: TOKENS.USER_CONTROLLER,
-    lifecycle: LIFECYCLE.SINGLETON,
+    lifecycle: LIFECYCLE.TRANSIENT,
     useFactory: (containerRef) => {
         const userService = containerRef.resolve(TOKENS.USER_SERVICE);
         return new UserController(userService);
